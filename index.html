@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>مسجد أبو جسار</title>
+<meta name="theme-color" content="#1a6b4e">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="أبو جسار">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f4f1e8;--card:#fff;--ink:#1b2a23;--mut:#6c7b73;--pri:#1a6b4e;--pri2:#0f4a35;--priInk:#fff;--line:#e4dfd0;--gold:#a97a1c;--tint:#e8f3ed;--warn:#b3392b;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1713;--card:#18231d;--ink:#e8efe9;--mut:#93a39a;--pri:#4fb88c;--pri2:#2f8a67;--priInk:#07130d;--line:#2a3a31;--gold:#e3b95f;--tint:#1f3328;--warn:#ef8a7c}}
+:root[data-theme="dark"]{--bg:#0f1713;--card:#18231d;--ink:#e8efe9;--mut:#93a39a;--pri:#4fb88c;--pri2:#2f8a67;--priInk:#07130d;--line:#2a3a31;--gold:#e3b95f;--tint:#1f3328;--warn:#ef8a7c}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.6}
+.hero{background:linear-gradient(160deg,var(--pri2),var(--pri));color:#fff;padding:26px 16px 100px;text-align:center;border-radius:0 0 28px 28px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;opacity:.12;background:radial-gradient(circle at 20% 30%,#fff 0 2px,transparent 3px),radial-gradient(circle at 70% 60%,#fff 0 2px,transparent 3px);background-size:38px 38px}
+.hero h1{margin:0;font-size:26px;position:relative}
+.hero svg{position:absolute;bottom:0;left:0;width:100%;height:auto;opacity:.28}
+body::after{content:"";position:fixed;left:0;right:0;bottom:0;height:150px;z-index:-1;opacity:.09;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 140'%3E%3Cg fill='%231a6b4e'%3E%3Crect x='40' y='40' width='16' height='100'/%3E%3Cpolygon points='36,40 48,12 60,40'/%3E%3Crect x='344' y='40' width='16' height='100'/%3E%3Cpolygon points='340,40 352,12 364,40'/%3E%3Cpath d='M120 140V100A80 80 0 0 1 280 100V140Z'/%3E%3Cpath d='M70 140V112A28 28 0 0 1 126 112V140Z'/%3E%3Cpath d='M274 140V112A28 28 0 0 1 330 112V140Z'/%3E%3Crect x='198' y='6' width='4' height='16'/%3E%3C/g%3E%3C/svg%3E") center bottom/min(100%,520px) auto no-repeat}
+.hero p{margin:2px 0 0;opacity:.85;position:relative;font-size:14px}
+.moon{font-size:34px;position:relative}
+main{max-width:520px;margin:-44px auto 0;padding:0 14px 30px;position:relative}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;margin:12px 0;box-shadow:0 4px 14px rgba(0,0,0,.06)}
+button{font:inherit;font-weight:600;cursor:pointer;border:0;border-radius:14px;padding:13px 16px;background:var(--pri);color:var(--priInk);width:100%;margin:6px 0}
+button.alt{background:transparent;color:var(--pri);border:1.5px solid var(--pri)}
+button.danger{background:var(--warn);color:#fff}
+input[type=text],input[type=password],input[type=date]{font:inherit;width:100%;padding:13px;border-radius:14px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);margin:6px 0}
+input:focus{outline:2px solid var(--pri);border-color:transparent}
+.sec{margin:14px 4px 4px;font-weight:700;color:var(--pri);font-size:15px}
+.item{display:flex;align-items:center;gap:12px;padding:12px;border:1.5px solid var(--line);border-radius:14px;margin:7px 0;background:var(--card);cursor:pointer;transition:.15s}
+.item.on{background:var(--tint);border-color:var(--pri)}
+.item input{width:22px;height:22px;accent-color:var(--pri);margin:0}
+.item span.t{flex:1}
+.badge{background:var(--tint);color:var(--gold);font-weight:700;border-radius:99px;padding:2px 10px;font-size:13px;white-space:nowrap}
+.item.on .badge{background:var(--pri);color:var(--priInk)}
+.locked{pointer-events:none;opacity:.6}
+.big{font-size:42px;font-weight:800;color:var(--gold);text-align:center;margin:0;line-height:1.2}
+.mut{color:var(--mut);font-size:14px}
+.center{text-align:center}
+.pill{background:var(--tint);color:var(--pri);border-radius:99px;padding:2px 12px;font-size:13px;font-weight:600}
+.bar{height:10px;background:var(--line);border-radius:99px;overflow:hidden;margin:8px 0}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--pri),var(--gold));border-radius:99px;transition:width .3s}
+.row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
+.row:last-child{border-bottom:0}
+.pts{font-weight:700;color:var(--gold)}
+.err{color:var(--warn);font-size:14px;min-height:20px}
+.done{background:var(--tint);border:1.5px solid var(--pri);border-radius:14px;padding:12px;text-align:center;color:var(--pri);font-weight:700}
+h3{margin:2px 0 8px;font-size:17px}
+details{border-bottom:1px solid var(--line);padding:10px 0}
+details:last-child{border-bottom:0}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:8px}
+.stat{display:flex;gap:8px}.stat div{flex:1;background:var(--tint);border-radius:14px;padding:10px;text-align:center}
+.stat b{display:block;font-size:22px;color:var(--gold)}
+</style>
+</head>
+<body>
+<div class="hero"><svg viewBox="0 0 400 140" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><g fill="#fff"><rect x="40" y="40" width="16" height="100"/><polygon points="36,40 48,12 60,40"/><rect x="344" y="40" width="16" height="100"/><polygon points="340,40 352,12 364,40"/><path d="M120 140V100A80 80 0 0 1 280 100V140Z"/><path d="M70 140V112A28 28 0 0 1 126 112V140Z"/><path d="M274 140V112A28 28 0 0 1 330 112V140Z"/><rect x="198" y="6" width="4" height="16"/></g></svg><div class="moon">🌙</div><h1>مسجد أبو جسار</h1><p>نقاط الطلاب اليومية</p></div>
+<main id="app"><div class="card center mut">جارٍ التحميل…</div></main>
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
+import { getFirestore, collection, doc, setDoc, onSnapshot } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js";
+const firebaseConfig = {
+  apiKey: "AIzaSyCjKbLTSErbybGGm0Y_KnK6eVD9Dy9awKY",
+  authDomain: "abojsar-243fe.firebaseapp.com",
+  projectId: "abojsar-243fe",
+  storageBucket: "abojsar-243fe.firebasestorage.app",
+  messagingSenderId: "700356421583",
+  appId: "1:700356421583:web:0e0799cd1a74967da1d4ba"
+};
+const fs = getFirestore(initializeApp(firebaseConfig));
+const fdb = {
+  collection: p => ({ onSnapshot: (ok, err) => onSnapshot(collection(fs, p), ok, err) }),
+  doc: p => ({ set: r => setDoc(doc(fs, ...p.split("/")), r) })
+};
+const SECTIONS=[
+ ["الصلوات",[["f1","صلاة الفجر",20],["f2","صلاة الظهر",10],["f3","صلاة العصر",10],["f4","صلاة المغرب",10],["f5","صلاة العشاء",10]]],
+ ["السنن الرواتب (12 ركعة)",[["s1","سنة الفجر (ركعتان)",10],["s2","قبل الظهر (ركعتان)",10],["s3","قبل الظهر (ركعتان أخريان)",10],["s4","بعد الظهر (ركعتان)",10],["s5","بعد المغرب (ركعتان)",10],["s6","بعد العشاء (ركعتان)",10]]],
+ ["الأذكار والقرآن",[["am","أذكار الصباح",50],["pm","أذكار المساء",50],["wird","الورد القرآني",50]]],
+ ["أعمال أخرى",[["duha","صلاة الضحى",10],["lessons","الدروس",100],["fri","قراءة الجمعة",100,"fri"]]]
+];
+const SHEIKH_PASS="123456";
+const CATS=[["k1","ذاكرين القرآن","من 5 إلى 7 سنوات"],["k2","رواد القرآن","من 7 سنوات إلى الصف السابع"],["k3","جيل القرآن","الصف الثامن والتاسع والعاشر"]];
+const catName=c=>(CATS.find(x=>x[0]===c)||[])[1];
+const glabel=s=>catName(s.cat)?catName(s.cat)+" "+s.group:"المجموعة "+s.group;
+const gkey=s=>(s.cat||"z")+"|"+s.group;
+const $=document.getElementById("app");
+let db=null,uid=null,me=null,all=[],unsub=null,mode="home",busy=false,confirming=false;
+
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const pad=n=>String(n).padStart(2,"0");
+const today=()=>{const d=new Date();return d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate())};
+const isFri=date=>new Date(date+"T00:00:00").getDay()===5;
+const applicable=date=>SECTIONS.flatMap(s=>s[1]).filter(i=>!i[3]||isFri(date));
+const maxPts=date=>applicable(date).reduce((a,i)=>a+i[2],0);
+const dayPts=(d,date)=>!d||!d.uni?0:applicable(date).reduce((a,i)=>a+(d.items&&d.items[i[0]]?i[2]:0),0);
+const total=s=>Object.entries(s.days||{}).reduce((a,[k,d])=>a+dayPts(d,k),0);
+const medal=i=>["🥇","🥈","🥉"][i]||"";
+
+function subscribe(){
+  if(unsub||!db)return;
+  unsub=db.collection("students").onSnapshot(snap=>{
+    all=snap.docs.map(d=>({id:d.id,...d.data()}));
+    if(me){const m=all.find(s=>s.id===me.id);if(m)me=m;}
+    if(mode==="student"&&me&&!busy)renderStudent(true);
+    else if(mode==="sheikh")renderSheikh();
+  },()=>{});
+}
+
+function renderHome(){
+  mode="home";
+  $.innerHTML=`<div class="card"><h3 class="center">أهلًا بك</h3><p class="mut center">سجّل عباداتك اليومية واجمع النقاط مع مجموعتك</p>
+  <button id="b1">طالب جديد</button><button class="alt" id="b3">دخول طالب مسجّل</button><button class="alt" id="b2">دخول الشيخ</button></div>`;
+  document.getElementById("b1").onclick=renderRegister;
+  document.getElementById("b3").onclick=renderPick;
+  document.getElementById("b2").onclick=renderSheikhLogin;
+}
+
+function renderRegister(){
+  mode="register";
+  $.innerHTML=`<div class="card"><h3>تسجيل جديد</h3><p class="mut">اكتب اسمك الثنائي (اسمك واسم أبيك)</p>
+  <input type="text" id="nm" placeholder="مثال: أحمد محمد" autocomplete="off"><p class="mut" style="margin:8px 0 0">اختر فئتك العمرية</p>${CATS.map(c=>`<label class="item" data-c="${c[0]}"><input type="radio" name="cat" value="${c[0]}"><span class="t">${c[1]}<br><small class="mut">${c[2]}</small></span></label>`).join("")}<div class="err" id="er"></div>
+  <button id="go">ابدأ</button><button class="alt" id="bk">رجوع</button></div>`;
+  document.getElementById("bk").onclick=renderHome;
+  document.querySelectorAll("input[name=cat]").forEach(r=>r.onchange=()=>document.querySelectorAll("[data-c]").forEach(l=>l.classList.toggle("on",l.querySelector("input").checked)));
+  document.getElementById("go").onclick=async()=>{
+    const name=document.getElementById("nm").value.trim().replace(/\s+/g," ");
+    const er=document.getElementById("er");
+    if(name.split(" ").length<2){er.textContent="الرجاء كتابة الاسم الثنائي";return;}
+    const cat=(document.querySelector("input[name=cat]:checked")||{}).value;
+    if(!cat){er.textContent="اختر فئتك العمرية";return;}
+    if(busy)return;busy=true;
+    try{
+      const counts={};all.filter(s=>s.cat===cat).forEach(s=>counts[s.group]=(counts[s.group]||0)+1);
+      let g=1;while((counts[g]||0)>=5)g++;
+      const rec={name,cat,group:g,days:{},created:Date.now()};
+      const id="s"+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+      await db.doc("students/"+id).set(rec);
+      me={id,...rec};busy=false;renderStudent();return;
+    }catch(e){er.textContent="تعذر الحفظ. تأكد أن لديك صلاحية المشاركة.";}
+    busy=false;
+  };
+}
+
+function renderStudent(keep){
+  mode="student";
+  const prev=document.getElementById("dt");
+  const date=(keep&&prev&&prev.value)||today();
+  const d=(me.days&&me.days[date])||{uni:false,items:{},done:false};
+  const done=!!d.done;
+  const mates=all.filter(s=>gkey(s)===gkey(me)).sort((a,b)=>total(b)-total(a));
+  const gTotal=mates.reduce((a,s)=>a+total(s),0);
+  const dp=dayPts(d,date),mx=maxPts(date);
+  const secs=SECTIONS.map(([title,items])=>{
+    const rows=items.filter(i=>!i[3]||isFri(date)).map(([k,l,p])=>{
+      const on=d.items&&d.items[k];
+      return `<label class="item ${on?"on":""}"><input type="checkbox" data-k="${k}" ${on?"checked":""}><span class="t">${l}</span><span class="badge">${p}</span></label>`;
+    }).join("");
+    return `<div class="sec">${title}</div>${rows}`;
+  }).join("");
+  $.innerHTML=`
+  <div class="card"><div class="center mut">${esc(me.name)} · <span class="pill">${esc(glabel(me))}</span></div>
+  <p class="big">${total(me)}</p><p class="mut center" style="margin:0">مجموع نقاطك</p></div>
+  <div class="card"><input type="date" id="dt" value="${date}" max="${today()}">
+  <label class="item ${d.uni?"on":""} ${done?"locked":""}"><input type="checkbox" id="uni" ${d.uni?"checked":""}><span class="t">كنت في الجامعة هذا اليوم</span></label>
+  <p class="mut" style="margin:2px 0 6px">إن لم تكن في الجامعة لا تُحسب نقاط هذا اليوم.</p>
+  <div class="bar"><i style="width:${mx?Math.round(dp/mx*100):0}%"></i></div>
+  <div class="mut center">نقاط هذا اليوم: <span class="pts">${dp}</span> من ${mx}</div>
+  <div id="list" class="${d.uni&&!done?"":"locked"}">${secs}</div>
+  <div style="margin-top:12px">${done?`<div class="done">✓ تم إنهاء تسجيل هذا اليوم</div>`:
+   confirming?`<div class="err center">بعد الإنهاء لا يمكن التعديل. هل أنت متأكد؟</div><button class="danger" id="yes">نعم، إنهاء التسجيل</button><button class="alt" id="no">إلغاء</button>`:
+   `<button id="fin">إنهاء التسجيل</button>`}</div></div>
+  <div class="card"><h3>مجموعتي · <span class="pts">${gTotal}</span> نقطة</h3>${mates.map((s,i)=>`<div class="row"><span>${medal(i)} ${esc(s.name)}${s.id===me.id?" (أنت)":""}</span><span class="pts">${total(s)}</span></div>`).join("")}
+  ${mates.length<5?`<p class="mut" style="margin-bottom:0">بانتظار انضمام ${5-mates.length} من الطلاب</p>`:""}</div>
+  <button class="alt" id="out">خروج وفتح خانة لطالب جديد</button>`;
+  document.getElementById("out").onclick=()=>{me=null;confirming=false;renderHome()};
+  const dtEl=document.getElementById("dt");
+  dtEl.onchange=()=>{confirming=false;if(dtEl.value)renderStudent(true)};
+  const save=async(finish)=>{
+    if(busy||done)return;busy=true;
+    const dt=dtEl.value||today();
+    const items={};document.querySelectorAll("[data-k]").forEach(c=>items[c.dataset.k]=c.checked);
+    const days={...(me.days||{}),[dt]:{uni:document.getElementById("uni").checked,items,done:!!finish}};
+    const rec={name:me.name,cat:me.cat||null,group:me.group,days,created:me.created||Date.now()};
+    try{await db.doc("students/"+me.id).set(rec);me={id:me.id,...rec};}catch(e){}
+    busy=false;confirming=false;renderStudent(true);
+  };
+  if(!done){
+    document.getElementById("uni").onchange=()=>save(false);
+    document.querySelectorAll("[data-k]").forEach(c=>c.onchange=()=>save(false));
+    const f=document.getElementById("fin");if(f)f.onclick=()=>{confirming=true;renderStudent(true)};
+    const y=document.getElementById("yes");if(y)y.onclick=()=>save(true);
+    const n=document.getElementById("no");if(n)n.onclick=()=>{confirming=false;renderStudent(true)};
+  }
+}
+
+function renderPick(){
+  mode="pick";
+  $.innerHTML=`<div class="card"><h3>دخول طالب مسجّل</h3><input type="text" id="q" placeholder="ابحث بالاسم" autocomplete="off"><div id="ls"></div><button class="alt" id="bk">رجوع</button></div>`;
+  const draw=()=>{
+    const q=document.getElementById("q").value.trim();
+    const l=all.filter(s=>!q||s.name.includes(q)).sort((a,b)=>a.name.localeCompare(b.name,"ar"));
+    document.getElementById("ls").innerHTML=l.length?l.map(s=>`<div class="item" data-id="${esc(s.id)}"><span class="t">${esc(s.name)}</span><span class="badge">${esc(catName(s.cat)||"")}</span></div>`).join(""):`<p class="mut center">لا توجد نتائج</p>`;
+    document.querySelectorAll("#ls [data-id]").forEach(e=>e.onclick=()=>{me=all.find(s=>s.id===e.dataset.id)||null;if(me)renderStudent()});
+  };
+  document.getElementById("q").oninput=draw;draw();
+  document.getElementById("bk").onclick=renderHome;
+}
+
+function renderSheikhLogin(){
+  mode="sheikhlogin";
+  $.innerHTML=`<div class="card"><h3>دخول الشيخ</h3><input type="password" id="pw" placeholder="كلمة السر" inputmode="numeric"><div class="err" id="er"></div>
+  <button id="go">دخول</button><button class="alt" id="bk">رجوع</button></div>`;
+  document.getElementById("bk").onclick=renderHome;
+  document.getElementById("go").onclick=()=>{
+    if(document.getElementById("pw").value===SHEIKH_PASS)renderSheikh();
+    else document.getElementById("er").textContent="كلمة السر غير صحيحة";
+  };
+}
+
+function renderSheikh(){
+  mode="sheikh";
+  const open=new Set([...document.querySelectorAll("details[open]")].map(e=>e.dataset.id));
+  const groups={};all.forEach(s=>(groups[gkey(s)]=groups[gkey(s)]||[]).push(s));
+  const keys=Object.keys(groups).sort((a,b)=>{const[x,y]=a.split("|"),[p,q]=b.split("|");return x.localeCompare(p)||(+y)-(+q)});
+  const sum=all.reduce((a,s)=>a+total(s),0);
+  $.innerHTML=`<div class="card"><div class="stat"><div><b>${all.length}</b>طالب</div><div><b>${keys.length}</b>مجموعة</div><div><b>${sum}</b>نقطة</div></div></div>`+
+  (keys.length?keys.map(g=>{
+    const list=groups[g].sort((a,b)=>total(b)-total(a));
+    return `<div class="card"><h3>${esc(glabel(groups[g][0]))} · <span class="pts">${list.reduce((a,s)=>a+total(s),0)}</span> نقطة</h3>`+
+    list.map((s,i)=>{
+      const ds=Object.entries(s.days||{}).sort((a,b)=>b[0].localeCompare(a[0]));
+      return `<details data-id="${esc(s.id)}" ${open.has(s.id)?"open":""}><summary><span>${medal(i)} ${esc(s.name)}</span><span class="pts">${total(s)}</span></summary>
+      <div class="mut" style="padding-top:6px">${ds.length?ds.map(([k,v])=>`<div class="row"><span>${esc(k)}</span><span>${v.uni?dayPts(v,k)+" نقطة":"خارج الجامعة"} ${v.done?"✓":"· مفتوح"}</span></div>`).join(""):"لا توجد تسجيلات بعد"}</div></details>`;
+    }).join("")+`</div>`;
+  }).join(""):`<div class="card mut center">لم يسجّل أي طالب بعد.</div>`)+
+  `<button class="alt" id="bk">خروج</button>`;
+  document.getElementById("bk").onclick=renderHome;
+}
+
+(async()=>{
+  db=fdb;
+  subscribe();
+  renderHome();
+  if("serviceWorker" in navigator){try{navigator.serviceWorker.register("sw.js")}catch(e){}}
+})();
+</script>
+</body>
+</html>
